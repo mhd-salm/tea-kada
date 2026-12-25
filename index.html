@@ -111,6 +111,7 @@ ul.li{list-style:none;padding:0 20px}.li li{display:flex;gap:12px;padding:6px 0}
 .tr{padding:12px 20px;border-bottom:1px solid var(--rule);scroll-margin:80px 0 120px}.tr.sel,.tk.sel{background:var(--on)}
 .tr .t{display:flex;align-items:center;gap:8px;min-height:32px}.tr .t b{flex:1;font-weight:600;font-size:18px;overflow-wrap:anywhere;line-height:1.25}
 .tr select{width:auto;min-height:44px;color:var(--grey)}
+.wa{display:flex;align-items:center;justify-content:center;text-align:center;text-decoration:none}.tk small.onl{color:var(--link);font-weight:600}
 .lw{display:block;color:var(--bad);font-weight:600;font-size:15px}.cap.bad{color:var(--bad)}
 .tr .f{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;margin-top:4px}.tr .f .st{margin-left:auto}
 .tr label{flex:1 1 64px;font-size:14px;color:var(--grey)}.tr label input{display:block;background:var(--box);border-radius:8px;padding:0 8px;font-weight:600;color:var(--ink)}
@@ -196,7 +197,7 @@ const ML={
 'Came in today':'ഇന്ന് വന്ന പണം','Came in':'വന്ന പണം','Cash in the drawer':'ഡ്രോയറിലെ പണം','All the cash, nothing taken off':'മുഴുവൻ പണവും, ഒന്നും കുറയ്ക്കാതെ','GPay / PhonePe':'GPay / PhonePe','Received from customers':'കസ്റ്റമേഴ്സ് അയച്ചത്','Another GPay':'മറ്റൊരു GPay','No GPay written':'GPay എഴുതിയിട്ടില്ല',
 'Left after expenses':'ചെലവ് കഴിഞ്ഞ് ബാക്കി','Left':'ബാക്കി','Came in {0} − expenses {1}':'വന്നത് {0} − ചെലവ് {1}','More went out than came in':'വന്നതിലും കൂടുതൽ ചെലവായി','Count the drawer and it shows here. Write 0 if it is empty.':'ഡ്രോയറിലെ പണം എണ്ണി എഴുതിയാൽ ഇവിടെ കാണാം. ഒന്നുമില്ലെങ്കിൽ 0 എഴുതുക.',
 '1 price missing. Fill it in':'1 വില എഴുതാനുണ്ട്','{0} prices missing. Fill them in':'{0} വില എഴുതാനുണ്ട്','drawer not counted':'ഡ്രോയർ എണ്ണിയിട്ടില്ല','1 price missing':'1 വില എഴുതാനുണ്ട്','{0} prices missing':'{0} വില എഴുതാനുണ്ട്','Open page':'പേജ് തുറക്കുക',
-'Note':'കുറിപ്പ്','Anything to remember':'ഓർക്കാനുള്ളത്','Copy for WhatsApp':'WhatsApp-നായി കോപ്പി ചെയ്യുക','Copied. Paste it in WhatsApp.':'കോപ്പി ചെയ്തു. WhatsApp-ൽ പേസ്റ്റ് ചെയ്യുക.','Copy was blocked':'കോപ്പി തടഞ്ഞു','Undo':'തിരിച്ചാക്കുക','Line removed':'വരി നീക്കി',
+'Note':'കുറിപ്പ്','Anything to remember':'ഓർക്കാനുള്ളത്','To take from home':'വീട്ടിൽ നിന്ന് എടുക്കാൻ','Tick it when it is done':'എടുത്താൽ ടിക്ക് ചെയ്യുക','Write what the shop needs, so nobody forgets':'കടയിലേക്ക് വേണ്ടത് എഴുതുക, മറക്കില്ല','What should we take from home?':'വീട്ടിൽ നിന്ന് എന്തെടുക്കണം?','Find goods or write a name':'തിരയുക, അല്ലെങ്കിൽ പേര് എഴുതുക','{0} is off the list':'{0} ലിസ്റ്റിൽ നിന്ന് മാറ്റി','On your list':'ലിസ്റ്റിലുണ്ട്','Send on WhatsApp':'WhatsApp-ൽ അയയ്ക്കുക','Copy the text':'കോപ്പി ചെയ്യുക','Copy for WhatsApp':'WhatsApp-നായി കോപ്പി ചെയ്യുക','Copied. Paste it in WhatsApp.':'കോപ്പി ചെയ്തു. WhatsApp-ൽ പേസ്റ്റ് ചെയ്യുക.','Copy was blocked':'കോപ്പി തടഞ്ഞു','Undo':'തിരിച്ചാക്കുക','Line removed':'വരി നീക്കി',
 'Who comes every day?':'എല്ലാ ദിവസവും വരുന്നത് ആരൊക്കെ?','A ticked name waits on the day page with an empty box.':'ടിക്ക് ചെയ്ത പേര് ദിവസത്തിന്റെ പേജിൽ ഒഴിഞ്ഞ കള്ളിയോടെ കാണും.','Last came {0}':'അവസാനം വന്നത് {0}','Not come yet':'ഇതുവരെ വന്നിട്ടില്ല','Another name':'മറ്റൊരു പേര്','Wrong spelling? Untick it and add the right name below.':'പേര് തെറ്റിയോ? ടിക്ക് മാറ്റി ശരിയായ പേര് താഴെ ചേർക്കുക.','Something missing or the count is wrong? Tap it in Stock and put the right count.':'എന്തെങ്കിലും കാണാനില്ലേ, അല്ലെങ്കിൽ എണ്ണം തെറ്റാണോ? സ്റ്റോക്കിൽ അത് തൊട്ട് ശരിയായ എണ്ണം എഴുതുക.','The book has not opened yet':'ബുക്ക് തുറന്നിട്ടില്ല','No connection. Keep writing what is new. What was written before does not show yet: do not write it again.':'ഇന്റർനെറ്റ് ഇല്ല. പുതിയത് മാത്രം എഴുതുക. മുമ്പ് എഴുതിയത് ഇപ്പോൾ കാണില്ല: അത് വീണ്ടും എഴുതരുത്.','Open Stock':'സ്റ്റോക്ക് തുറക്കുക','Saved. What already went to the shop keeps its old price.':'സേവ് ആയി. കടയിലേക്ക് പോയതിന് പഴയ വില തന്നെ.','Saved. {0} at home stay as they are. Change their unit in the market trip.':'സേവ് ആയി. വീട്ടിലെ {0} അതുപോലെ തന്നെ. യൂണിറ്റ് മാർക്കറ്റ് യാത്രയിൽ മാറ്റുക.','Add':'ചേർക്കുക',
 'GPay / PhonePe boxes':'GPay / PhonePe കള്ളികൾ','One box for each account that gets money from customers.':'കസ്റ്റമർ പണം അയയ്ക്കുന്ന ഓരോ അക്കൗണ്ടിനും ഒരു കള്ളി.','Whose is it?':'ആരുടേതാണ്?','Done':'കഴിഞ്ഞു',
 'Taken this day':'ഈ ദിവസം എടുത്തത്','Home price for one {0}':'ഒരു {0}-ന് വീട്ടിലെ വില','Not taken, remove it':'എടുത്തിട്ടില്ല, നീക്കുക','{0} removed':'{0} നീക്കി',
@@ -238,6 +239,7 @@ const late=()=>{const h=new Date().getHours();return h>=18||h<4};
      g:<id>        {n,cat,u,c,h,l}  goods list. c = wholesale price, h = home price, l = warn when this many are left (not set = 1, 0 = never)
      s:<id>        {n,on}           seller who comes every day (on false = asked, said no)
      a:<id>        {n}              GPay account
+     w:<good or id> {n,g}           to take from home: a reminder only, no count and no money. g empty = a name that is not in the goods list
      r:<id>:<day>  {n,a}            daily cost from that day on
    Each phone only writes documents of its own, one a week (log/<monday>~<phone>). Reading joins them all, and for every box the latest time wins.
    So two phones can never write over each other, sending something twice does no harm, and a late answer changes nothing.
@@ -399,7 +401,7 @@ function vDay(busy){
  const d=V.date,T0=today(),isT=d===T0,near=isT||d===add(T0,-1);
  const came=(id,lab,hint)=>`<div class="ln"><label class="n" for="m-${esc(id)}">${esc(lab)}<small>${t(hint)}</small></label><input class="amt" id="m-${esc(id)}" data-m="${esc(id)}" inputmode="decimal" placeholder="₹" autocomplete="off" enterkeyhint="${id==='drawer'?'done':'next'}"></div>`;
  const h=`<div class="band y"><div class="pick"><h1>${isT?t('Today'):near?t('Yesterday'):df(d,{day:'numeric',month:'long'})}<small>${near?long(d):df(d,{weekday:'long'})+' '+d.slice(0,4)}</small></h1><input type="date" id="dpick" max="${T0}" value="${d}" aria-label="${t('Choose a day')}"></div>${icb('l','flip','Day before','data-n="-1"')}${icb('r','flip','Day after',`data-n="1" ${isT?'disabled':''}`)}${gear()}</div>
- <div class="sum y" id="sum"></div><div id="news"></div>
+ <div class="sum y" id="sum"></div><div id="news"></div>${isT?'<section id="rem"></section>':''}
  <section><div class="sec"><h2>${t('Sellers')}</h2><button class="txt" data-do="daily">${t('Daily list')}</button></div><p class="note" id="who" style="padding:0 20px 12px">${t('Write who you pay and how much.')}</p><div id="sellers"></div><div class="chips" id="chips" hidden></div></section>
  <section id="fromhome"><div class="sec b"><h2>${t('Taken from home')}<small id="hn"></small></h2><button class="w" id="tb" data-do="take"></button></div><div id="goods"></div></section>
  ${costs(d).map(f=>`<div class="ln fx" data-a="${num(f.a)}"><span class="n">${esc(costName(f.n))}<small></small></span><span class="amt"></span></div>`).join('')}
@@ -407,9 +409,34 @@ function vDay(busy){
  <section class="came"><div class="sec"><h2>${t(isT?'Came in today':'Came in')}</h2><button class="txt" data-do="accts">+ ${t('Another GPay')}</button></div>${accounts(d).map(a=>came(a.id,a.n,'Received from customers')).join('')}${came('drawer',t('Cash in the drawer'),'All the cash, nothing taken off')}</section>
  <div class="fin y" id="fin"></div>
  <div class="ln"><input class="n" id="note" style="background:none" placeholder="${t('Note')}: ${t('Anything to remember')}" aria-label="${t('Note')}" autocomplete="off" enterkeyhint="done"></div>
- <div class="pad"><button class="btn" id="cp" data-do="copyday">${t('Copy for WhatsApp')}</button></div>`;
+ <div class="pad" id="cp"><a class="btn go wa" id="wa" target="_blank" rel="noopener">${t('Send on WhatsApp')}</a><button class="btn" data-do="copyday">${t('Copy the text')}</button></div>`;
  if(h!==page){if(busy)stale=true;else{HOLD=false;paint(h)}}
- goodsRows();syncSellers();syncBoxes();sumDay()}
+ remRows();goodsRows();syncSellers();syncBoxes();sumDay()}
+
+/* what to take from home next time: written at the shop, ticked off at home. Only a reminder, it never touches the sum */
+const rem=()=>rows('w').sort(byId),remName=x=>good(x.g)?.n||x.n||'',atHome=g=>[...home().values()].filter(e=>e.g===g&&e.q>0).map(e=>qf(e.q)+' '+e.u).join(', ');
+const remSmall=g=>g?`<small>${atHome(g)?t('{0} at home',esc(atHome(g))):t('None left at home')}</small>`:'';
+function remRows(){const box=$('#rem');if(!box)return;const L=rem();
+ const h=`<div class="sec"><h2>${t('To take from home')}<small>${t(L.length?'Tick it when it is done':'Write what the shop needs, so nobody forgets')}</small></h2><button class="txt" data-do="remind">+ ${t('Add')}</button></div>${L.map(x=>`<button class="it" data-do="remoff" data-k="${esc(x.k)}"><span class="bx"></span><span class="nm">${esc(remName(x))}${remSmall(x.g)}</span></button>`).join('')}`;
+ if(box.dataset.h!==h){box.dataset.h=h;box.innerHTML=h}}
+let RL=[];
+function remSheet(first){ // goods at home; what was on the list before comes first, then what is taken most often
+ if(first){const n={},from=add(today(),-30),H=new Set([...home().values()].filter(e=>e.q>0).map(e=>e.g));for(const g of IX.keys())if(g[0]==='h'&&g.slice(2)>=from)for(const x of rows(g))n[x.g]=(n[x.g]||0)+1;
+  const s=x=>{const w=B.get('w:'+x.id);return(w?w.gone?1e6:2e6:0)+(n[x.id]||0)};
+  RL=[...rem().filter(x=>!x.g).map(x=>({k:x.k,n:x.n,g:''})),...rows('g').filter(p=>H.has(p.id)||onList(p.id)).sort((a,b)=>s(b)-s(a)||byName(a,b)).map(p=>({k:'w:'+p.id,n:p.n,g:p.id}))]}
+ const y=$('#dlg').scrollTop,q=first?'':$('#rn').value;
+ sheet(head(t('What should we take from home?'))+`<div class="addn"><input id="rn" value="${esc(q)}" placeholder="${t('Find goods or write a name')}" aria-label="${t('Find goods or write a name')}" autocomplete="off" autocapitalize="words" enterkeyhint="done"><button class="btn go" data-do="addrem">${t('Add')}</button></div>${RL.map(r=>{const w=B.get(r.k),on=!!w&&!w.gone;return`<button class="it" data-do="remtick" data-k="${esc(r.k)}" data-rn="${esc(key(r.n))}" aria-pressed="${on}"><span class="bx">${on?ico('ok'):''}</span><span class="nm">${esc(r.n)}${remSmall(r.g)}</span></button>`}).join('')}`);
+ remFind();if(!first)$('#dlg').scrollTop=y}
+const remFind=()=>{const q=key($('#rn').value);$$('#dlg [data-rn]').forEach(e=>e.hidden=!!q&&!e.dataset.rn.includes(q))},remPut=r=>put(r.k,{n:r.n,g:r.g,gone:false});
+/* the day as a message: the three figures first, then what they are made of */
+let wtm;const waLink=()=>{const a=$('#wa');if(a&&day(V.date).any)a.href='https://wa.me/?text='+encodeURIComponent(dayText())}; // made when typing pauses, and again the moment the button is touched
+for(const e of['pointerdown','focusin'])document.addEventListener(e,x=>{if(x.target.id==='wa')waLink()},true);
+function dayText(){const d=day(V.date),L=sellers().R.filter(r=>r.a),M=[...accounts(V.date).map(a=>[a.n,d.M.find(x=>x.id===a.id)?.a]),[t('Cash in the drawer'),d.cash]].filter(a=>a[1]!=null),P=[];
+ P.push([long(V.date)],[t('Came in')+' '+(M.length?nf(d.came):'–'),t('Expenses')+' '+nf(d.exp),t('Left after expenses')+' '+(d.done?rs(d.left):'– ('+why(d)+')')]);
+ if(L.length)P.push([t('Sellers'),...L.map(l=>(tidy(l.n)||t('Other'))+' '+nf(l.a))]);
+ if(d.G.length)P.push([t('Taken from home'),...d.G.map(g=>g.n+' '+qf(g.q)+' '+g.u+' × '+(g.p==null?'–':nf(g.p)+' = '+nf(g.amt)))]);
+ P.push(d.R.map(f=>costName(f.n)+' '+nf(f.a)),M.map(a=>a[0]+' '+nf(a[1])),d.note?[d.note]:[]);
+ return P.filter(p=>p.length).map(p=>p.join('\n')).join('\n\n')}
 
 /* 1. sellers: the daily ones first, each with a box waiting, then whoever else came, then an open line */
 function sellers(on){ // on = the row with the cursor: it keeps the line it shows
@@ -473,7 +500,7 @@ function sumDay(){
  $$('.fx').forEach(e=>{e.classList.toggle('wait',!d.any);e.querySelector('small').textContent=d.any?t('Added by itself'):t('Added by itself once you write something');e.querySelector('.amt').textContent=d.any?nf(e.dataset.a):''});
  $('#expl').textContent=expL;const x=$('#exp');x.textContent=d.any?nf(d.exp):'–';x.classList.toggle('none',!d.any);
  put_('#fin',`<div class="top"><span>${leftL}</span>${done?`<span class="num">${rs(d.left)}</span>`:''}</div>`+(done?`<p class="eq">${eq}</p>${d.left<0?`<p class="eq">${t('More went out than came in')}</p>`:''}${d.gpay==null?`<p class="eq">${t('No GPay written')}</p>`:''}`:d.cash!=null&&d.miss?fill:`<p>${t('Count the drawer and it shows here. Write 0 if it is empty.')}</p>`));
- $('#cp').hidden=!d.done;fit()}
+ $('#cp').hidden=!d.any;clearTimeout(wtm);wtm=setTimeout(waLink,400);fit()}
 
 /* sheets that belong to the day */
 document.fonts?.addEventListener?.('loadingdone',()=>fit());
@@ -495,12 +522,13 @@ const sum3=l=>r3(l.reduce((a,b)=>a+num(b),0));
 const findBox=x=>`<div class="find">${ico('s')}<input id="find" type="search" value="${esc(V.find)}" placeholder="${t('Find goods')}" aria-label="${t('Find goods')}" autocomplete="off">${x?`<button class="txt" data-do="item">+ ${t('New goods')}</button>`:''}</div>`;
 const stepper=(r,x)=>`<div class="st"><button data-do="step" data-n="-1" aria-label="${t('One less')} ${esc(r.n)}">${ico('minus')}</button><input data-f="q" inputmode="decimal" value="${esc(x.q||'')}" placeholder="0" aria-label="${t('How many')} ${esc(r.n)}" autocomplete="off" enterkeyhint="done"><button data-do="step" data-n="1" aria-label="${t('One more')} ${esc(r.n)}">${ico('plus')}</button></div>`;
 const priceOn=(d,e)=>{const x=rows('h:'+d).sort(byId).filter(x=>x.g===e.g&&x.u===e.u&&x.p!=null).at(-1),p=good(e.g);return!x||d===today()&&p?.u===e.u&&num(p.t?.h)>num(x.t?.p)?e.h:x.p}; // already taken that day: the same price again, unless the home price was changed since
+const onList=g=>{const w=B.get('w:'+g);return!!w&&!w.gone};
 let ORD=new Map();const tripRows=()=>{const L=tripSort();for(const r of L)if(!ORD.has(r.k))ORD.set(r.k,ORD.size);return L.sort((a,b)=>ORD.get(a.k)-ORD.get(b.k))};
 function tripSort(){const d=T[V.v];
  if(V.v!=='take'){const last={};for(const b of rows('b')){const w=b.day+trip(b);if(!(last[b.g]>w))last[b.g]=w}
   const need=V.v==='buy'?low():new Map();return all('g').filter(p=>!p.gone||d.rows[p.id]).sort((a,b)=>{const s=need.has(b.id)-need.has(a.id);if(s)return s;const x=last[a.id]||'z',y=last[b.id]||'z';return x<y?1:x>y?-1:byName(a,b)}).map(p=>({k:p.id,g:p.id,n:p.n,cat:p.cat||'Other',u:p.u,c:p.c??null,h:p.h??null,left:need.get(p.id)}))} // what runs low first, then new ones, then what came last
  const n={},from=add(today(),-30);for(const g of IX.keys())if(g[0]==='h'&&g.slice(2)>=from)for(const x of rows(g))n[x.g]=(n[x.g]||0)+1; // what they take most often comes first
- return[...home().values()].filter(e=>e.q>0||d.rows[e.k]).sort((a,b)=>(n[b.g]||0)-(n[a.g]||0)||byName(a,b)).map(e=>({k:e.k,g:e.g,n:e.n,cat:e.cat,u:e.u,max:Math.max(0,e.q),h:priceOn(d.day||today(),e)}))}
+ return[...home().values()].filter(e=>e.q>0||d.rows[e.k]).sort((a,b)=>onList(b.g)-onList(a.g)||(n[b.g]||0)-(n[a.g]||0)||byName(a,b)).map(e=>({k:e.k,g:e.g,n:e.n,cat:e.cat,u:e.u,max:Math.max(0,e.q),h:priceOn(d.day||today(),e)}))}
 const rowVals=(r,x={})=>{const u=x.u||r.u,same=u===r.u;return{u,q:num(x.q),c:x.c!=null?val(x.c):same?r.c??null:null,h:x.h!=null?val(x.h):same?r.h:home().get(r.g+'|'+u)?.h??null}};
 function calc(){const k=V.v,d=T[k],out=[],bad={};
  for(const r of tripRows()){const v=rowVals(r,d.rows[r.k]);if(!(v.q>0))continue;
@@ -511,7 +539,7 @@ function calc(){const k=V.v,d=T[k],out=[],bad={};
 const tripBand=(c,title)=>{const d=T[V.v].day||today(),old=V.v!=='fix'&&T[V.v].day&&d<today()&&written(V.v);return`<div class="band sheetband ${c}">${icb('l','back','Back')}<div class="pick"><h1>${t(title)}<small>${d===today()?t('Today')+', ':''}${short(d)} · <u>${t('change date')}</u></small></h1><input type="date" id="tpick" max="${today()}" value="${d}" aria-label="${t('change date')}"></div>${V.v==='fix'?'':`<button style="padding:0 12px;font-weight:700" data-do="clear">${t('Clear')}</button>`}</div>${old?`<div class="news"><span>${t('You started this list on {0}.',short(d))}</span><button data-do="makeday">${t('Make it today')}</button></div>`:''}`};
 const nofind=()=>`<p class="pad note" id="nof" hidden>${t('No goods with that name.')}</p>`;
 function vTake(){const d=T.take,R=tripRows();
- paint(tripBand('b','What are you taking?')+(R.length?(R.length>6?findBox():'')+`<div class="th"><span>${t('Goods')}</span><span>${t('Home price')}</span><span>${t('How many')}</span></div>`+R.map(r=>{const x=d.rows[r.k]||{},v=rowVals(r,x);return`<div class="tk" data-k="${esc(r.k)}" data-name="${esc(key(r.n))}"><span><b>${esc(r.n)}</b><small>${t('{0} at home',qf(r.max)+' '+esc(r.u))}</small></span><input class="hp" data-f="h" inputmode="decimal" value="${mf(v.h)}" placeholder="${t('price?')}" aria-label="${t('Home price')} ${esc(r.n)}" autocomplete="off" enterkeyhint="done">${stepper(r,x)}<p role="status" hidden></p></div>`}).join('')+nofind()+`<div class="pad"><p class="note">${t('Something missing or the count is wrong? Tap it in Stock and put the right count.')}</p><button class="btn" data-do="tostock">${t('Open Stock')}</button></div>`
+ paint(tripBand('b','What are you taking?')+(R.length?(R.length>6?findBox():'')+`<div class="th"><span>${t('Goods')}</span><span>${t('Home price')}</span><span>${t('How many')}</span></div>`+R.map(r=>{const x=d.rows[r.k]||{},v=rowVals(r,x);return`<div class="tk" data-k="${esc(r.k)}" data-name="${esc(key(r.n))}"><span><b>${esc(r.n)}</b><small>${t('{0} at home',qf(r.max)+' '+esc(r.u))}</small>${onList(r.g)?`<small class="onl">${t('On your list')}</small>`:''}</span><input class="hp" data-f="h" inputmode="decimal" value="${mf(v.h)}" placeholder="${t('price?')}" aria-label="${t('Home price')} ${esc(r.n)}" autocomplete="off" enterkeyhint="done">${stepper(r,x)}<p role="status" hidden></p></div>`}).join('')+nofind()+`<div class="pad"><p class="note">${t('Something missing or the count is wrong? Tap it in Stock and put the right count.')}</p><button class="btn" data-do="tostock">${t('Open Stock')}</button></div>`
   :`<div class="pad"><p>${t('Nothing at home to take. First write what you bought.')}</p><button class="btn go" data-do="buy">${t('Write what you bought')}</button></div>`));
  filter();sumTrip()}
 function vBuy(){const d=T[V.v],R=tripRows(),K=[...new Set(R.map(r=>r.cat))];if(V.cat!=='All'&&!K.includes(V.cat))V.cat='All';
@@ -628,15 +656,19 @@ const act={
  daily:()=>dailySheet(1),tick(b){const n=b.dataset.n;everyDay(n,!daily().some(x=>key(x.n)===key(n)));dailySheet()},
  addname(){const n=tidy($('#dn').value);if(!n)return $('#dn').focus();if(!NAMES.some(x=>key(x)===key(n)))NAMES.push(n);everyDay(n,true);dailySheet()},
  accts:()=>acctSheet(),addacct(){const n=tidy($('#an').value);if(!n)return $('#an').focus();put('a:'+uid(),{n});acctSheet()},rmacct(b){put('a:'+b.dataset.id,{gone:true});acctSheet()},
- async copyday(){const d=day(V.date),L=sellers().R.filter(r=>r.a),x=[long(V.date),...(L.length?['',t('Sellers'),...L.map(l=>`${tidy(l.n)||t('Other')} ${nf(l.a)}`)]:[]),...(d.G.length?['',t('Taken from home'),...d.G.map(g=>`${g.n} ${qf(g.q)} ${g.u} × ${nf(g.p)} = ${nf(g.amt)}`)]:[]),'',...d.R.map(f=>`${costName(f.n)} ${nf(f.a)}`),`${t('Expenses')} ${nf(d.exp)}`,'',...accounts(V.date).map(a=>[a.n,d.M.find(x=>x.id===a.id)?.a]).filter(a=>a[1]!=null).map(a=>`${a[0]} ${nf(a[1])}`),`${t('Cash in the drawer')} ${nf(d.cash)}`,`${t('Came in')} ${nf(d.came)}`,'',`${t('Left after expenses')} ${rs(d.left)}`,...(d.note?['',d.note]:[])];
-  try{await navigator.clipboard.writeText(x.join('\n'));toast(t('Copied. Paste it in WhatsApp.'))}catch{toast(t('Copy was blocked'))}},
+ remind:()=>remSheet(1),remoff(b){const x=B.get(b.dataset.k),u=change(()=>put(x.k,{gone:true}));draw();toast(t('{0} is off the list',remName(x)),()=>{u();draw()})},
+ remtick(b){$('#rn').value='';const r=RL.find(r=>r.k===b.dataset.k),w=B.get(r.k);w&&!w.gone?put(r.k,{gone:true}):remPut(r);remSheet()},
+ addrem(){const n=tidy($('#rn').value);if(!n)return $('#rn').focus();const p=rows('g').find(p=>key(p.n)===key(n));let r=RL.find(r=>p?r.g===p.id:key(r.n)===key(n));
+  if(!r)RL.unshift(r=p?{k:'w:'+p.id,n:p.n,g:p.id}:{k:all('w').find(x=>!x.g&&key(x.n)===key(n))?.k||'w:'+uid(),n,g:''});remPut(r);$('#rn').value='';remSheet();$('#rn').focus()},
+ async copyday(){
+  try{await navigator.clipboard.writeText(dayText());toast(t('Copied. Paste it in WhatsApp.'))}catch{toast(t('Copy was blocked'))}},
  // market and taking
  buy(){if(!written('buy'))T.buy=blankTrip();enter('buy')},cat(b){V.cat=b.dataset.c;draw(true)},more(){V.tn+=20;const y=scrollY;draw(true);scrollTo(0,y)},
  makeday(){T[V.v].day=today();keepDraft();draw(true)},
  step(b){const r=b.closest('[data-k]'),q=r.querySelector('[data-f=q]'),n=Math.max(0,r3(num(q.value)+ +b.dataset.n));q.value=n||'';if(V.v==='fix')T.fix.dirty=1;setRow(r.dataset.k,{q:q.value})},
  clear(){const k=V.v,was=T[k];T[k]={...blankTrip(),day:was.day};keepDraft();draw(true);if(Object.keys(was.rows).length)toast(t('Cleared'),()=>{T[k]=was;keepDraft();draw(true)})},
  savetake(){const d=T.take,{out,bad}=calc();if(!out.length||Object.keys(bad).length)return;const on=okDate(d.day||today()),ks=[];
-  const u=change(()=>{out.forEach((o,i)=>{const k='h:'+on+':'+uid(i);ks.push(k);put(k,{g:o.g,n:o.n,u:o.u,q:o.q,p:o.h});if(o.h!=null&&d.rows[o.k]?.h!=null)learn(o.g,o.u,o.h,on)});if(d.line&&out.some(o=>o.k===d.lk))put(d.line,{gone:true})});
+  const u=change(()=>{out.forEach((o,i)=>{const k='h:'+on+':'+uid(i);ks.push(k);put(k,{g:o.g,n:o.n,u:o.u,q:o.q,p:o.h});if(o.h!=null&&d.rows[o.k]?.h!=null)learn(o.g,o.u,o.h,on)});if(on===today())for(const o of out)if(onList(o.g))put('w:'+o.g,{gone:true});if(d.line&&out.some(o=>o.k===d.lk))put(d.line,{gone:true})});
   T.take=blankTrip();keepDraft();V.date=on;V.fresh=ks;V.till=Date.now()+3000;V.to='fromhome';leave();
   toast(t('Saved: {0} taken to shop',cnt(out.length)),()=>{u();T.take=d;keepDraft();draw(true)})},
  savebuy(){const k=V.v,d=T[k],{out,bad}=calc();if(!out.length||Object.keys(bad).length)return;const on=okDate(d.day||today()),id=d.trip||uid(),old=new Map(rows('b').filter(x=>trip(x)===id).map(x=>[x.k,x]));
@@ -678,8 +710,9 @@ let lastKey=0;
 document.addEventListener('input',e=>{const x=e.target,f=x.dataset.f,tidyBox=d=>{const v=clean(x.value,d);if(v!==x.value)x.value=v};lastKey=Date.now();
  if(x.dataset.s){if(x.dataset.s==='a')tidyBox();sd[+x.dataset.i][x.dataset.s]=x.value;sd.dirty=1}
  else if(x.id==='find'){V.find=x.value;filter()}
+ else if(x.id==='rn')remFind();
  else if(x.dataset.m){tidyBox();put('m:'+V.date+':'+x.dataset.m,{a:val(x.value)});clearTimeout(hdt);HOLD=x.dataset.m==='drawer';if(HOLD)hdt=setTimeout(()=>{HOLD=false;sumDay()},900);sumDay()}
- else if(x.id==='note')put('d:'+V.date+':note',{x:x.value.slice(0,300)});
+ else if(x.id==='note'){put('d:'+V.date+':note',{x:x.value.slice(0,300)});sumDay()}
  else if(x.id==='gq'||x.id==='pq'){tidyBox(3);fit()}
  else if(x.id==='pw'||x.id==='ph'||x.id==='gh')tidyBox();else if(x.id==='pl')tidyBox(3);
  else if(x.id==='pu')$('#pt').textContent=t('Prices are for one {0}.',x.value);
@@ -699,7 +732,7 @@ document.addEventListener('focusout',e=>{const x=e.target;if(money(x)){const v=m
   if(V.v==='day'&&mode!=='opening'){syncSellers();syncBoxes();sumDay()}if(stale&&!typing()){stale=false;draw()}},120)});
 /* Next on the keyboard walks through the empty boxes in the order of the sum: sellers, missing prices, GPay, the drawer */
 document.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT')return;e.preventDefault();const x=e.target;
- if(x.id==='dn')return act.addname();if(x.id==='an')return act.addacct();if(x.id==='pn')return $('#pw').focus();if(x.id==='pw')return $('#ph').focus();if(x.id==='ph'&&!IT.id&&$('#pq'))return $('#pq').focus();if(x.dataset.acct)return x.blur();if(x.closest('dialog'))return $('#dlg .go')?.click();
+ if(x.id==='dn')return act.addname();if(x.id==='rn')return act.addrem();if(x.id==='an')return act.addacct();if(x.id==='pn')return $('#pw').focus();if(x.id==='pw')return $('#ph').focus();if(x.id==='ph'&&!IT.id&&$('#pq'))return $('#pq').focus();if(x.dataset.acct)return x.blur();if(x.closest('dialog'))return $('#dlg .go')?.click();
  const w=rowOf(x),open=w?.dataset.kind==='new';if(x.dataset.f==='n'&&!open)return w.querySelector('.amt').focus();
  if(x.dataset.f==='a'&&w.dataset.kind==='other')return $('#sellers .sr:last-child .n').focus();
  if(open||x.dataset.f==='p'||x.dataset.f==='a'||x.dataset.m){const L=$$('#sellers .amt,#goods .p,#pg [data-m]'),n=L.slice(L.indexOf(open?w.querySelector('.amt'):x)+1).find(i=>!i.value&&rowOf(i)?.dataset.kind!=='new');return n?n.focus():x.blur()}
